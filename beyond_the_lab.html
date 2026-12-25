@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Mfg. & Automation Lab</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo1.png" type="image/x-icon">
+    <style>
+        .facilities-section {
+            margin-top: 0;
+        }
+        .pdf-viewer {
+            width: 100%;
+            height: 600px; /* Adjust height as needed */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="header"></div>
+        <div class="pdata">
+            <hr><h2 class="text-center">Beyond the Lab</h2><hr>
+            <div class="gallery">
+                <figure>
+                    <img src="gallery/trek_2026_gate.jpg" alt="Lab trek at the IIT Tirupati main gate" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false; ">
+                    <figcaption>At the IIT Tirupati main gate before the lab trek, Dec. 19, 2026</figcaption>
+                </figure>
+                <figure>
+                    <img src="gallery/trek_2026_forest.jpg" alt="Lab trek in the forest" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false; ">
+                    <figcaption>In the forest during the lab trek, Tirupati, Dec. 19, 2026</figcaption>
+                </figure>
+                <figure>
+                    <img src="gallery/trek_2026_valley.jpg" alt="Valley seen from the hill" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false; ">
+                    <figcaption>View of the valley from the hill during the lab trek, Tirupati, Dec. 19, 2026</figcaption>
+                </figure>
+                <figure>
+                    <img src="gallery/trek_2026_view.jpg" alt="Enjoying the view from the hill" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false; ">
+                    <figcaption>Enjoying the view from the hill during the lab trek, Tirupati, Dec. 19, 2026</figcaption>
+                </figure>
+                <figure>
+                    <img src="gallery/trek_2026_lunch.jpg" alt="Group meal after the lab trek" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false; ">
+                    <figcaption>Group meal after the lab trek, Tirupati, Dec. 19, 2026</figcaption>
+                </figure>
+                 <figure>
+                    <img src="gallery/summer24.jpg" alt="Summer Intern Student" loading="lazy" onclick="openModal(this)" oncontextmenu="openModal(this); return false;">
+                    <figcaption>Summer intern students, June - July, 2024</figcaption>
+                </figure>
+            </div>
+        </div>
+    </main>
+
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
+
+    <script>
+        function openModal(element) {
+            event.preventDefault();  // Prevent the default context menu from appearing
+            var modal = document.getElementById("myModal");
+            var modalImg = document.getElementById("img01");
+            var captionText = document.getElementById("caption");
+            modal.style.display = "block";
+            modalImg.src = element.src;
+            captionText.innerHTML = element.nextElementSibling.innerHTML;
+        }
+
+        function closeModal() {
+            var modal = document.getElementById("myModal");
+            modal.style.display = "none";
+        }
+    </script>
+      <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
